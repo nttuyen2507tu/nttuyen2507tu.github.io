@@ -1,91 +1,244 @@
-TU
-NGUYỄN THỊ THẢO UYÊN
-MARKETING PORTFOLIO
-About
-Focus
-Projects
-Contact
-HELLO, I'M THẢO UYÊN ✳
-Create Stories.
-Spark Connections.
-Mình là Nguyễn Thị Thảo Uyên, sinh viên ngành Quản trị kinh doanh, định hướng Marketing tại Học viện Tài chính. Mình yêu thích việc quan sát hành vi người tiêu dùng, sáng tạo nội dung và tìm ra những cách kể chuyện giúp thương hiệu kết nối với khách hàng.
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F5EF">
+  <meta name="description" content="Portfolio Marketing & Event Content của Nguyễn Thị Thảo Uyên – sinh viên Marketing tại Học viện Tài chính.">
+  <title>Nguyễn Thị Thảo Uyên | Event Content & Marketing Portfolio</title>
+  <style>
+    :root {
+      --cream: #f7f5ef;
+      --navy: #213047;
+      --blue: #3459db;
+      --coral: #f18b69;
+      --white: #ffffff;
+      --muted: #5c6677;
+      --line: #e8e6e0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--navy); background: var(--cream); font-family: "Segoe UI", Arial, sans-serif; line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 3px solid var(--coral); outline-offset: 5px; border-radius: 3px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .site-nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 25px; }
+    .brand { display: flex; align-items: center; gap: 11px; line-height: 1.1; }
+    .monogram { width: 39px; height: 39px; border-radius: 11px; background: var(--blue); color: white; display: grid; place-items: center; font-weight: 900; letter-spacing: -1.5px; }
+    .brand-name { font-weight: 800; font-size: 14px; }
+    .brand-name small { font-weight: 700; color: var(--blue); display: block; font-size: 10px; letter-spacing: 1.5px; margin-top: 5px; }
+    .menu { display: flex; align-items: center; gap: clamp(12px, 3vw, 30px); font-weight: 650; font-size: 13px; }
+    .menu a:hover, .inline-link:hover { color: var(--blue); }
+    .hero { padding-block: 70px 95px; display: grid; grid-template-columns: 1.25fr 0.9fr; align-items: center; gap: 55px; }
+    .eyebrow { font-weight: 850; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--blue); }
+    h1 { font-size: clamp(40px, 5vw, 68px); letter-spacing: -2.5px; line-height: 1.12; margin: 18px 0 22px; }
+    h1 span { color: var(--blue); }
+    .intro { font-size: 16px; color: var(--muted); max-width: 620px; margin: 0; }
+    .hero-name { color: var(--navy); font-weight: 800; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
+    .pill { background: #fff; border: 1px solid var(--line); color: #475366; border-radius: 100px; font-size: 12px; font-weight: 650; padding: 6px 14px; }
+    .actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; min-height: 45px; font-size: 14px; font-weight: 750; border-radius: 9px; transition: transform .15s ease, background .15s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: white; background: var(--blue); }
+    .btn-outline { border: 1px solid #cdd1da; background: white; }
+    .art { border-radius: 28px; background: var(--blue); min-height: 376px; display: grid; place-items: center; position: relative; overflow: hidden; isolation: isolate; }
+    .art-circle { position: absolute; width: 285px; height: 285px; border-radius: 50%; background: var(--coral); top: 40px; right: -92px; }
+    .art-card { position: relative; z-index: 1; padding: 28px; background: #fff7e8; transform: rotate(-7deg); border-radius: 18px; box-shadow: 12px 15px 0 #21304755; font-size: clamp(27px, 3vw, 38px); line-height: 1.2; font-weight: 950; letter-spacing: -1px; }
+    .sparkle { position: absolute; bottom: 0; left: 35px; color: #ffe8a0; font-size: 100px; line-height: 1; }
+    .art-caption { position: absolute; right: 20px; bottom: 16px; font-size: 11px; letter-spacing: 2px; color: #fff; font-weight: 800; }
+    section { margin-bottom: 90px; scroll-margin-top: 32px; }
+    .heading { font-size: clamp(28px, 4vw, 38px); line-height: 1.2; margin: 7px 0 24px; letter-spacing: -1px; }
+    .panel { background: white; border-radius: 22px; border: 1px solid var(--line); padding: clamp(25px, 4vw, 42px); }
+    .about-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 35px; align-items: start; }
+    .about-grid h3 { font-size: 22px; margin: 0 0 12px; }
+    .about-grid p { color: var(--muted); margin: 0 0 14px; }
+    .quick-info { background: #f7f8ff; border-radius: 15px; padding: 25px; }
+    .quick-info p { margin: 0 0 14px; font-size: 14px; }
+    .quick-info p:last-child { margin-bottom: 0; }
+    .quick-info strong { display: block; color: var(--navy); }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .card-number { color: var(--coral); font-size: 32px; font-weight: 900; }
+    .card h3 { font-size: 19px; margin: 10px 0; }
+    .card p { color: var(--muted); font-size: 14px; margin: 0; }
+    .section-lead { color: var(--muted); max-width: 720px; margin: -6px 0 26px; }
+    .project-status { display: inline-block; color: var(--blue); font-size: 11px; text-transform: uppercase; letter-spacing: 1.1px; font-weight: 850; margin-bottom: 8px; }
+    .status-done { color: #15803d; background: #dcfce7; padding: 3px 9px; border-radius: 6px; }
+    .project-card { min-height: 265px; display: flex; flex-direction: column; }
+    .project-card .project-bottom { margin-top: auto; padding-top: 20px; font-size: 12px; color: #767e89; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .project-link { color: var(--blue); font-weight: 750; font-size: 13px; }
+    .project-link:hover { text-decoration: underline; }
+    .skill-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { border: 1px solid #ccd5f4; background: #f1f4ff; color: #3045a2; padding: 9px 15px; border-radius: 100px; font-size: 13px; font-weight: 700; }
+    .contact { background: var(--navy); color: white; text-align: center; padding: 65px 30px; border-radius: 25px; }
+    .contact .eyebrow { color: var(--coral); }
+    .contact .heading { margin-top: 10px; }
+    .contact p { color: #cbd3df; margin: 0 auto 28px; max-width: 660px; }
+    .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .contact .btn-coral { background: var(--coral); color: var(--navy); }
+    .contact .btn-ghost { border: 1px solid rgba(255,255,255,0.3); color: white; }
+    footer { padding: 25px 0 45px; text-align: center; color: #6b7482; font-size: 12px; }
+    @media (max-width: 850px) {
+      .hero { grid-template-columns: 1fr; gap: 36px; padding-block: 45px 70px; }
+      .art { min-height: 320px; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 32px, 1120px); }
+      .site-nav { align-items: flex-start; flex-direction: column; }
+      .menu { gap: 16px; flex-wrap: wrap; }
+      h1 { letter-spacing: -1.8px; }
+      .art { min-height: 280px; }
+      .cards { grid-template-columns: 1fr; }
+      section { margin-bottom: 65px; }
+      .contact { padding-inline: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav wrap" aria-label="Điều hướng chính">
+    <a href="#top" class="brand" aria-label="Nguyễn Thị Thảo Uyên – Về đầu trang">
+      <span class="monogram">TU</span>
+      <span class="brand-name">NGUYỄN THỊ THẢO UYÊN<small>EVENT CONTENT & MARKETING PORTFOLIO</small></span>
+    </a>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#focus">Focus</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-Content Marketing
-Social Media
-Brand Storytelling
-Khám phá dự án →
-Tìm hiểu về mình
-CREATE.
-CONNECT.
-INSPIRE.
-✳THẢO UYÊN / 2026
-01 / ABOUT ME
-Curious mind. Creative spirit.
-Xin chào, mình là Thảo Uyên!
-Mình đang theo học ngành Quản trị kinh doanh, định hướng Marketing tại Học viện Tài chính. Mình hứng thú với cách một nội dung phù hợp có thể thu hút sự chú ý, truyền tải thông điệp và tạo ra kết nối với đúng đối tượng.
+  <header class="hero wrap" id="top">
+    <div>
+      <div class="eyebrow">HELLO, I'M THẢO UYÊN ✳</div>
+      <h1>Capture Moments.<br><span>Create Stories.</span></h1>
+      <p class="intro">Mình là <span class="hero-name">Nguyễn Thị Thảo Uyên</span>, sinh viên năm 3 chuyên ngành Marketing tại Học viện Tài chính. Mình yêu thích sáng tạo nội dung ngắn, ghi lại khoảnh khắc hậu trường sự kiện và biến những trải nghiệm đời thường thành câu chuyện gần gũi trên nền tảng số.</p>
+      <div class="pill-row" aria-label="Các lĩnh vực quan tâm">
+        <span class="pill">Event Content</span>
+        <span class="pill">Short-form Video</span>
+        <span class="pill">Social Media</span>
+        <span class="pill">Visual Storytelling</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects">Xem sản phẩm thực tế →</a>
+        <a class="btn btn-outline" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">Kênh TikTok @motchutuyen ↗</a>
+      </div>
+    </div>
+    <div class="art" aria-label="Hình minh họa sáng tạo với ba từ Capture, Create, Connect">
+      <div class="art-circle"></div>
+      <div class="art-card">CAPTURE.<br>CREATE.<br>CONNECT.</div>
+      <div class="sparkle" aria-hidden="true">✳</div>
+      <div class="art-caption">THẢO UYÊN / 2026</div>
+    </div>
+  </header>
 
-Mình yêu thích Content Marketing, truyền thông số và quá trình tìm hiểu người xem: họ quan tâm điều gì, vì sao họ dừng lại trước một nội dung và điều gì khiến họ ghi nhớ thương hiệu.
+  <main class="wrap">
+    <section id="about" aria-labelledby="about-title">
+      <div class="eyebrow">01 / ABOUT ME</div>
+      <h2 class="heading" id="about-title">Curious mind. Active spirit.</h2>
+      <div class="panel about-grid">
+        <div>
+          <h3>Xin chào, mình là Thảo Uyên!</h3>
+          <p>Mình đang theo học chuyên ngành Marketing tại Học viện Tài chính (AOF). Với định hướng phát triển ở mảng <strong>Event Content & Media</strong>, mình hứng thú với quy trình xây dựng nội dung trước – trong – sau sự kiện: từ lên ý tưởng kịch bản, ghi hình hậu trường đến dựng video recap bắt nhịp cảm xúc.</p>
+          <p>Bên cạnh việc tự học quay dựng trên CapCut và thiết kế trên Canva, mình từng trải nghiệm công việc dịch vụ tại môi trường F&B cũng như tham gia các hoạt động tình nguyện tại trường (như chương trình hiến máu <em>Sức Trẻ Tài Chính</em>). Những trải nghiệm thực tế này giúp mình rèn luyện sự linh hoạt, khả năng phối hợp đội nhóm và tinh thần chịu áp lực tốt trong các môi trường năng động.</p>
+          <p>Mình xây dựng kênh cá nhân <strong>Một chút Uyên</strong> như một cuốn nhật ký học nghề từ con số 0 — nơi lưu giữ những sản phẩm đầu tay chân thật và hành trình trưởng thành mỗi ngày.</p>
+        </div>
+        <aside class="quick-info" aria-label="Thông tin nhanh">
+          <p><strong>Education</strong>Học viện Tài chính (AOF)</p>
+          <p><strong>Major</strong>Quản trị kinh doanh · Marketing</p>
+          <p><strong>Target Role</strong>Event Content / Media Intern</p>
+          <p><strong>Personal Channel</strong>TikTok: @motchutuyen</p>
+        </aside>
+      </div>
+    </section>
 
-Portfolio này là nơi mình tập hợp quá trình học hỏi, các sản phẩm thực hành và những dự án Marketing sẽ tiếp tục hoàn thiện.
+    <section id="focus" aria-labelledby="focus-title">
+      <div class="eyebrow">02 / WHAT I FOCUS ON</div>
+      <h2 class="heading" id="focus-title">Ideas grounded in real moments.</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-number">01.</div>
+          <h3>Event Content & Recap</h3>
+          <p>Ghi lại không khí chương trình, khoảnh khắc hậu trường (BTS) và dựng video recap ngắn gọn, giàu cảm xúc.</p>
+        </article>
+        <article class="card">
+          <div class="card-number">02.</div>
+          <h3>Short-form Video</h3>
+          <p>Lên kịch bản, quay bằng điện thoại và biên tập video TikTok/Reels bắt nhịp âm thanh, tối ưu trải nghiệm xem.</p>
+        </article>
+        <article class="card">
+          <div class="card-number">03.</div>
+          <h3>Social Media Content</h3>
+          <p>Viết caption, xây dựng tuyến nội dung gần gũi và thiết kế ấn phẩm truyền thông cơ bản bằng Canva.</p>
+        </article>
+      </div>
+    </section>
 
-Education
-Học viện Tài chính (AOF)
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="eyebrow">03 / SELECTED WORK</div>
+      <h2 class="heading" id="projects-title">Learning by creating.</h2>
+      <p class="section-lead">Tập hợp các sản phẩm thực tế và dự án thực hành mình tự tay lên ý tưởng, ghi hình và biên tập trong quá trình theo đuổi mảng Event & Media Content.</p>
+      <div class="cards">
+        <article class="card project-card">
+          <div><span class="project-status status-done">Đã hoàn thiện</span></div>
+          <h3>Concert Recap: Tinh Hà Say Hi</h3>
+          <p>Video ngắn ghi lại hành trình từ màn hình laptop đến không khí thực tế tại concert Day 4. Tự thực hiện quay góc máy, cắt chuyển cảnh bắt nhịp nhạc và thiết kế watermark bản quyền.</p>
+          <div class="project-bottom">
+            <span>CapCut · Tỷ lệ 16:9</span>
+            <a class="project-link" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">Xem trên TikTok ↗</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div><span class="project-status">Đang phát triển</span></div>
+          <h3>Kênh TikTok "Một chút Uyên"</h3>
+          <p>Dự án xây dựng thương hiệu cá nhân của sinh viên Marketing năm 3: chia sẻ nhật ký học nghề từ số 0, góc nhìn đời sống và trải nghiệm tham gia các hoạt động sự kiện.</p>
+          <div class="project-bottom">
+            <span>Content · Storytelling</span>
+            <a class="project-link" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">@motchutuyen ↗</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div><span class="project-status">Dự án thực hành</span></div>
+          <h3>Event Media & Content Plan</h3>
+          <p>Bản kế hoạch truyền thông mẫu cho sự kiện sinh viên: phân chia tuyến bài trước – trong – sau sự kiện, checklist góc quay recap và mẫu caption thu hút tương tác.</p>
+          <div class="project-bottom">
+            <span>Canva · Content Calendar</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-Field
-Quản trị kinh doanh · Marketing
-
-Focus
-Content · Digital · Storytelling
-
-Mindset
-Observe · Learn · Create
-
-02 / WHAT I FOCUS ON
-Ideas grounded in understanding.
-01.
-Content Marketing
-Tìm hiểu cách viết nội dung rõ thông điệp, có mục tiêu và phù hợp với người đọc.
-
-02.
-Social Media
-Quan sát xu hướng và cách thương hiệu giao tiếp với cộng đồng trên các nền tảng số.
-
-03.
-Consumer Insight
-Rèn luyện góc nhìn về nhu cầu, hành vi và động lực của khách hàng.
-
-03 / SELECTED WORK
-Learning by creating.
-Đây là các nhóm sản phẩm mình dự định bổ sung vào portfolio. Case study, hình ảnh và kết quả thực tế sẽ được cập nhật khi hoàn thiện; mình không sử dụng số liệu hoặc thành tích minh họa như kết quả thật.
-
-Đang chuẩn bị nội dung
-Content Writing Collection
-Bộ sưu tập bài viết và ý tưởng content, kèm mục tiêu, đối tượng độc giả và lựa chọn thông điệp.
-
-Dự kiến: bài viết · caption · content angle
-Ý tưởng thực hành
-Social Media Campaign
-Bản thực hành lên ý tưởng chiến dịch truyền thông: mục tiêu, khách hàng, nội dung và lịch đăng.
-
-Dự kiến: campaign brief · content calendar
-Đang xây dựng
-Consumer Insight Notes
-Nơi tổng hợp những quan sát, phân tích và bài học về hành vi người tiêu dùng.
-
-Dự kiến: research notes · insight summary
-04 / SKILLS IN PROGRESS
-Always learning, always improving.
-Những lĩnh vực mình đang học hỏi và thực hành, không phải danh sách chứng chỉ hay tuyên bố thành thạo.
-
-Content Writing
-Content Planning
-Social Media
-Market Research
-Brand Storytelling
-Creative Thinking
-05 / LET'S CONNECT
-Good stories start with a connection.
-Cảm ơn bạn đã ghé thăm portfolio của mình. Mình luôn sẵn sàng học hỏi và kết nối qua những câu chuyện, ý tưởng và cơ hội trong lĩnh vực Marketing.
-
-Xem GitHub của mình ↗
-© 2026 Nguyễn Thị Thảo Uyên · Create Stories. Spark Connections.
+    <section aria-labelledby="skills-title">
+      <div class="eyebrow">04 / TOOLS & SKILLS</div>
+      <h2 class="heading" id="skills-title">Always learning, always improving.</h2>
+      <p class="section-lead">Các công cụ và kỹ năng thực hành mình đang trực tiếp sử dụng để tạo ra sản phẩm mỗi ngày.</p>
+      <div class="skill-bar">
+        <span class="skill">CapCut Video Editing</span>
+        <span class="skill">Canva Design</span>
+        <span class="skill">Mobile Filming</span>
+        <span class="skill">Short-form Scriptwriting</span>
+        <span class="skill">Event Recap & BTS</span>
+        <span class="skill">Social Media Copywriting</span>
+        <span class="skill">Teamwork & Event Support</span>
+      </div>
+    </section>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="eyebrow">05 / LET'S CONNECT</div>
+      <h2 class="heading" id="contact-title">Good stories start with a connection.</h2>
+      <p>Cảm ơn anh/chị đã dành thời gian ghé thăm portfolio của em. Em luôn sẵn sàng học hỏi, lắng nghe góp ý và đồng hành cùng team trong các dự án truyền thông – sự kiện sắp tới.</p>
+      <div class="contact-actions">
+        <a class="btn btn-coral" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">Xem kênh TikTok @motchutuyen ↗</a>
+        <a class="btn btn-ghost" href="mailto:nttuyen2507@gmail.com">Gửi Email cho em ✉</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"> 2026 Nguyễn Thị Thảo Uyên · Event Content & Marketing Portfolio</footer>
+</body>
+</html>
