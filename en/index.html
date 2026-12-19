@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F5EF">
+  <meta name="description" content="Event Content & Marketing Portfolio of Nguyen Thi Thao Uyen – Marketing student at the Academy of Finance.">
+  <title>Nguyen Thi Thao Uyen | Event Content & Marketing Portfolio</title>
+  <style>
+    :root {
+      --cream: #f7f5ef;
+      --navy: #213047;
+      --blue: #3459db;
+      --coral: #f18b69;
+      --white: #ffffff;
+      --muted: #5c6677;
+      --line: #e8e6e0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--navy); background: var(--cream); font-family: "Segoe UI", Arial, sans-serif; line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 3px solid var(--coral); outline-offset: 5px; border-radius: 3px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .site-nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 25px; }
+    .brand { display: flex; align-items: center; gap: 11px; line-height: 1.1; }
+    .monogram { width: 39px; height: 39px; border-radius: 11px; background: var(--blue); color: white; display: grid; place-items: center; font-weight: 900; letter-spacing: -1.5px; }
+    .brand-name { font-weight: 800; font-size: 14px; }
+    .brand-name small { font-weight: 700; color: var(--blue); display: block; font-size: 10px; letter-spacing: 1.5px; margin-top: 5px; }
+    .menu { display: flex; align-items: center; gap: clamp(12px, 3vw, 30px); font-weight: 650; font-size: 13px; }
+    .menu a:hover, .inline-link:hover { color: var(--blue); }
+    .hero { padding-block: 70px 95px; display: grid; grid-template-columns: 1.25fr 0.9fr; align-items: center; gap: 55px; }
+    .eyebrow { font-weight: 850; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--blue); }
+    h1 { font-size: clamp(40px, 5vw, 68px); letter-spacing: -2.5px; line-height: 1.12; margin: 18px 0 22px; }
+    h1 span { color: var(--blue); }
+    .intro { font-size: 16px; color: var(--muted); max-width: 620px; margin: 0; }
+    .hero-name { color: var(--navy); font-weight: 800; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
+    .pill { background: #fff; border: 1px solid var(--line); color: #475366; border-radius: 100px; font-size: 12px; font-weight: 650; padding: 6px 14px; }
+    .actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; min-height: 45px; font-size: 14px; font-weight: 750; border-radius: 9px; transition: transform .15s ease, background .15s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: white; background: var(--blue); }
+    .btn-outline { border: 1px solid #cdd1da; background: white; }
+    .art { border-radius: 28px; background: var(--blue); min-height: 376px; display: grid; place-items: center; position: relative; overflow: hidden; isolation: isolate; }
+    .art-circle { position: absolute; width: 285px; height: 285px; border-radius: 50%; background: var(--coral); top: 40px; right: -92px; }
+    .art-card { position: relative; z-index: 1; padding: 28px; background: #fff7e8; transform: rotate(-7deg); border-radius: 18px; box-shadow: 12px 15px 0 #21304755; font-size: clamp(27px, 3vw, 38px); line-height: 1.2; font-weight: 950; letter-spacing: -1px; }
+    .sparkle { position: absolute; bottom: 0; left: 35px; color: #ffe8a0; font-size: 100px; line-height: 1; }
+    .art-caption { position: absolute; right: 20px; bottom: 16px; font-size: 11px; letter-spacing: 2px; color: #fff; font-weight: 800; }
+    section { margin-bottom: 90px; scroll-margin-top: 32px; }
+    .heading { font-size: clamp(28px, 4vw, 38px); line-height: 1.2; margin: 7px 0 24px; letter-spacing: -1px; }
+    .panel { background: white; border-radius: 22px; border: 1px solid var(--line); padding: clamp(25px, 4vw, 42px); }
+    .about-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 35px; align-items: start; }
+    .about-grid h3 { font-size: 22px; margin: 0 0 12px; }
+    .about-grid p { color: var(--muted); margin: 0 0 14px; }
+    .quick-info { background: #f7f8ff; border-radius: 15px; padding: 25px; }
+    .quick-info p { margin: 0 0 14px; font-size: 14px; }
+    .quick-info p:last-child { margin-bottom: 0; }
+    .quick-info strong { display: block; color: var(--navy); }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .card-number { color: var(--coral); font-size: 32px; font-weight: 900; }
+    .card h3 { font-size: 19px; margin: 10px 0; }
+    .card p { color: var(--muted); font-size: 14px; margin: 0; }
+    .section-lead { color: var(--muted); max-width: 720px; margin: -6px 0 26px; }
+    .project-status { display: inline-block; color: var(--blue); font-size: 11px; text-transform: uppercase; letter-spacing: 1.1px; font-weight: 850; margin-bottom: 8px; }
+    .status-done { color: #15803d; background: #dcfce7; padding: 3px 9px; border-radius: 6px; }
+    .project-card { min-height: 265px; display: flex; flex-direction: column; }
+    .project-card .project-bottom { margin-top: auto; padding-top: 20px; font-size: 12px; color: #767e89; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .project-link { color: var(--blue); font-weight: 750; font-size: 13px; }
+    .project-link:hover { text-decoration: underline; }
+    .skill-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { border: 1px solid #ccd5f4; background: #f1f4ff; color: #3045a2; padding: 9px 15px; border-radius: 100px; font-size: 13px; font-weight: 700; }
+    .contact { background: var(--navy); color: white; text-align: center; padding: 65px 30px; border-radius: 25px; }
+    .contact .eyebrow { color: var(--coral); }
+    .contact .heading { margin-top: 10px; }
+    .contact p { color: #cbd3df; margin: 0 auto 28px; max-width: 660px; }
+    .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .contact .btn-coral { background: var(--coral); color: var(--navy); }
+    .contact .btn-ghost { border: 1px solid rgba(255,255,255,0.3); color: white; }
+    footer { padding: 25px 0 45px; text-align: center; color: #6b7482; font-size: 12px; }
+    @media (max-width: 850px) {
+      .hero { grid-template-columns: 1fr; gap: 36px; padding-block: 45px 70px; }
+      .art { min-height: 320px; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 32px, 1120px); }
+      .site-nav { align-items: flex-start; flex-direction: column; }
+      .menu { gap: 16px; flex-wrap: wrap; }
+      h1 { letter-spacing: -1.8px; }
+      .art { min-height: 280px; }
+      .cards { grid-template-columns: 1fr; }
+      section { margin-bottom: 65px; }
+      .contact { padding-inline: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav wrap" aria-label="Main navigation">
+    <a href="#top" class="brand" aria-label="Nguyen Thi Thao Uyen – Back to top">
+      <span class="monogram">TU</span>
+      <span class="brand-name">NGUYEN THI THAO UYEN<small>EVENT CONTENT & MARKETING PORTFOLIO</small></span>
+    </a>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#focus">Focus</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero wrap" id="top">
+    <div>
+      <div class="eyebrow">HELLO, I'M THAO UYEN ✳</div>
+      <h1>Capture Moments.<br><span>Create Stories.</span></h1>
+      <p class="intro">I'm <span class="hero-name">Nguyen Thi Thao Uyen</span>, a third-year Marketing student at the Academy of Finance. I am passionate about short-form content creation, capturing behind-the-scenes event moments, and turning everyday experiences into relatable digital stories.</p>
+      <div class="pill-row" aria-label="Areas of interest">
+        <span class="pill">Event Content</span>
+        <span class="pill">Short-form Video</span>
+        <span class="pill">Social Media</span>
+        <span class="pill">Visual Storytelling</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects">View Selected Work →</a>
+        <a class="btn btn-outline" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">TikTok: Uyên Tập Lớn ↗</a>
+      </div>
+    </div>
+    <div class="art" aria-label="Creative illustration featuring Capture, Create, Connect">
+      <div class="art-circle"></div>
+      <div class="art-card">CAPTURE.<br>CREATE.<br>CONNECT.</div>
+      <div class="sparkle" aria-hidden="true">✳</div>
+      <div class="art-caption">THAO UYEN / 2026</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about" aria-labelledby="about-title">
+      <div class="eyebrow">01 / ABOUT ME</div>
+      <h2 class="heading" id="about-title">Curious mind. Active spirit.</h2>
+      <div class="panel about-grid">
+        <div>
+          <h3>Hi there, I'm Thao Uyen!</h3>
+          <p>I am currently majoring in Marketing at the Academy of Finance (AOF). Focusing on <strong>Event Content & Media</strong>, I enjoy the complete pre-, during-, and post-event content workflow: from script ideation and behind-the-scenes filming to editing emotionally engaging recap videos.</p>
+          <p>Alongside self-teaching video editing on CapCut and graphic design on Canva, I have gained hands-on experience working in fast-paced F&B service environments as well as volunteering in campus campaigns (such as the <em>Suc Tre Tai Chinh</em> blood drive). These experiences have sharpened my adaptability, teamwork, and resilience under pressure.</p>
+          <p>I built my personal TikTok channel, <strong>Uyên Tập Lớn</strong>, as a hands-on learning journal from scratch — documenting my early creative projects and daily growth in content production.</p>
+        </div>
+        <aside class="quick-info" aria-label="Quick information">
+          <p><strong>Education</strong>Academy of Finance (AOF)</p>
+          <p><strong>Major</strong>Business Administration · Marketing</p>
+          <p><strong>Target Role</strong>Content Creator / Media & Social Assistant</p>
+          <p><strong>Personal Channel</strong>TikTok: Uyên Tập Lớn (@motchutuyen)</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="focus" aria-labelledby="focus-title">
+      <div class="eyebrow">02 / WHAT I FOCUS ON</div>
+      <h2 class="heading" id="focus-title">Ideas grounded in real moments.</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-number">01.</div>
+          <h3>Event Content & Recap</h3>
+          <p>Capturing live event atmospheres, behind-the-scenes (BTS) highlights, and editing concise, emotionally resonant recap videos.</p>
+        </article>
+        <article class="card">
+          <div class="card-number">02.</div>
+          <h3>Short-form Video</h3>
+          <p>Scripting, mobile filming, and editing beat-synced TikTok/Reels videos optimized for viewer retention and storytelling.</p>
+        </article>
+        <article class="card">
+          <div class="card-number">03.</div>
+          <h3>Social Media Content</h3>
+          <p>Writing engaging captions, developing relatable content pillars, and designing clean social visuals using Canva.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="eyebrow">03 / SELECTED WORK</div>
+      <h2 class="heading" id="projects-title">Learning by creating.</h2>
+      <p class="section-lead">A curated collection of real-world videos and hands-on projects I conceptualized, filmed, and edited while pursuing Event & Media Content.</p>
+      <div class="cards">
+        <article class="card project-card">
+          <div><span class="project-status status-done">Completed</span></div>
+          <h3>Concert Recap: Tinh Ha Say Hi</h3>
+          <p>A short-form recap capturing the journey from laptop screen to the live atmosphere at Concert Day 4. Independently handled camera angles, beat-synced transitions, and custom copyright watermarking.</p>
+          <div class="project-bottom">
+            <span>CapCut · 16:9 Aspect Ratio</span>
+            <a class="project-link" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">Watch on TikTok ↗</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div><span class="project-status">In Progress</span></div>
+          <h3>TikTok Channel "Uyên Tập Lớn"</h3>
+          <p>A personal branding project by a third-year Marketing student: sharing a behind-the-scenes learning journal from zero, lifestyle vlogs, and live event experiences.</p>
+          <div class="project-bottom">
+            <span>Content · Storytelling</span>
+            <a class="project-link" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">Visit Channel ↗</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div><span class="project-status">Practice Project</span></div>
+          <h3>Event Media & Content Plan</h3>
+          <p>A sample communications plan for a student event: breaking down pre-, during-, and post-event content pillars, recap filming shot-lists, and engagement-focused caption templates.</p>
+          <div class="project-bottom">
+            <span>Canva · Content Calendar</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-title">
+      <div class="eyebrow">04 / TOOLS & SKILLS</div>
+      <h2 class="heading" id="skills-title">Always learning, always improving.</h2>
+      <p class="section-lead">The practical tools and creative skills I use daily to bring content ideas to life.</p>
+      <div class="skill-bar">
+        <span class="skill">CapCut Video Editing</span>
+        <span class="skill">Canva Design</span>
+        <span class="skill">Mobile Filming</span>
+        <span class="skill">Short-form Scriptwriting</span>
+        <span class="skill">Event Recap & BTS</span>
+        <span class="skill">Social Media Copywriting</span>
+        <span class="skill">Teamwork & Event Support</span>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="eyebrow">05 / LET'S CONNECT</div>
+      <h2 class="heading" id="contact-title">Good stories start with a connection.</h2>
+      <p>Thank you for taking the time to visit my portfolio. I am always eager to learn, welcome constructive feedback, and collaborate on upcoming media, content, and event projects.</p>
+      <div class="contact-actions">
+        <a class="btn btn-coral" href="https://www.tiktok.com/@motchutuyen" target="_blank" rel="noopener noreferrer">Visit TikTok @motchutuyen ↗</a>
+        <a class="btn btn-ghost" href="mailto:nttuyen2507@gmail.com">Send Me an Email ✉</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">© 2026 Nguyen Thi Thao Uyen · Event Content & Marketing Portfolio</footer>
+</body>
+</html>
